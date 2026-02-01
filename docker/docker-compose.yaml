@@ -1,0 +1,12 @@
+services:
+  chromadb:
+    image: chromadb/chroma:1.4.2.dev96
+    container_name: chromadb-example-001
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - chromadb_data:/data
+
+volumes:
+  chromadb_data:
